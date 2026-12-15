@@ -33,8 +33,8 @@ def rho(n):
         g = 1
         while g == 1:
             x = (x * x + c) % n
-            y = (y * y + c) % n
-            y = (y * y + c) % n
+            for _ in range(2):
+                y = (y * y + c) % n
             g = gcd(abs(x - y), n)
         if g < n:
             return g
