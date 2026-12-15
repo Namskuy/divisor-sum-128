@@ -56,7 +56,7 @@ def sigma(n):
     f = []
     factor(n, f)
     s = 1
-    for p in set(f):
+    for p in sorted(set(f)):
         s *= (p ** (f.count(p) + 1) - 1) // (p - 1)
     return s
 
